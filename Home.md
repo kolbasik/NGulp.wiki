@@ -1,1 +1,4 @@
-scriptcs Gulpfile.csx -- clean javascript
+## Command line
+```bash
+$ scriptcs Gulpfile.csx -- clean javascript
+```
